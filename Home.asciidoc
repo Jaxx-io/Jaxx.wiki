@@ -1,0 +1,7 @@
+Welcome to the Jaxx wiki!
+
+I got here from the source code.  Just downloaded it.  I have no idea what to do with it now.
+
+Apparently it's not ./configure && make && make install.  :) 
+
+Any hints?
